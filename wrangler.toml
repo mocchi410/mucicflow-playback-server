@@ -1,0 +1,8 @@
+name = "musicflow-playback-server"
+main = "src/index.js"
+compatibility_date = "2026-12-28"
+
+[vars]
+# "*" is convenient for initial testing. Restrict this to your app's origin
+# before production, e.g. "https://yourname.github.io".
+ALLOWED_ORIGINS = "*"
